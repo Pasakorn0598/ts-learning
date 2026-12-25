@@ -13,4 +13,4 @@ function describe(s: CartState): undefined | string {
   }
 }
 
-console.log(describe({ kind: "error", stationId: 5 }));
+console.log(describe({ kind: "loading", stationId: 5 }));
